@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MakeenSalalahDay02/1.0.0": {
+        "runtime": {
+          "MakeenSalalahDay02.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MakeenSalalahDay02/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
